@@ -1,0 +1,16 @@
+body {
+    background:black;
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+.moon {
+    position: absolute;
+    top: 80px;
+    left: 70%;
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(circle at 30% 305,#fdfdfd, #cfccfc 70%);
+    border-radius: 50%;
+    box-shadow: 0 0 40px 15px  rgba(rgb(206, 190, 190), green, blue, alpha);
+}
